@@ -1,5 +1,4 @@
-
-
+#Requires -RunAsAdministrator
 
 #Citrix Removal interactive needed
 Write-Host "Uninstalling Citrix"
